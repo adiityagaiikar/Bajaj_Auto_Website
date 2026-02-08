@@ -1,0 +1,20 @@
+{
+  "name": "ramani-bajaj-dealership",
+  "version": "1.0.0",
+  "description": "Official Bajaj Auto Dealership Website - Ramani Bajaj, Gondia",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["bajaj", "dealership", "scooter", "ecommerce"],
+  "author": "Ramani Bajaj",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
